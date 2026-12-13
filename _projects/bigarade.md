@@ -3,7 +3,7 @@ title: bigarade
 years: "2026"
 dates: "Sep 2026"
 note: ""
-tags: [rust, luau, linux, active]
+tags: [rust, wayland, luau, linux]
 summary: "Bigarade is an extensible file converter and toolkit for Wayland on Linux, written in Rust with an embedded scripting layer in Luau."
 source: ""
 link: ""
