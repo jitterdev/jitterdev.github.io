@@ -7,7 +7,7 @@ tags: [minecraft, java, fabric]
 summary: "Magnolia is a magic modpack for Fabric 1.21.1 focusing on world dynamics, interaction, and multiplayer."
 source: "https://github.com/jitterdev/magnolia"
 link: "https://modrinth.com/modpack/magnolia"
-order: 8
+order: 9
 ---
 Duis aute irure dolor in **reprehenderit** in voluptate velit esse *cillum dolore* eu fugiat nulla pariatur. A [link](https://example.com) works too.
 

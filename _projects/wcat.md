@@ -6,7 +6,7 @@ note: ""
 tags: [minecraft, java, fabric, archived]
 summary: "Who Cares About That is a mod for Fabric 1.21.1 that removes the \"Accidentally adding the same item stack twice\" crash."
 link: "https://modrinth.com/mod/wcat"
-order: 10
+order: 11
 ---
 Duis aute irure dolor in **reprehenderit** in voluptate velit esse *cillum dolore* eu fugiat nulla pariatur. A [link](https://example.com) works too.
 

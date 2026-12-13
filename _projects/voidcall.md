@@ -7,7 +7,7 @@ tags: [roblox, luau, game]
 summary: "Voidcall is a hardcore closed-community roleplay game built off of decompiled versions of old Deepwoken."
 more: "Voidcall was formerly known as Elusive Last."
 link: "https://www.roblox.com/communities/35144551/Voidcall"
-order: 9
+order: 10
 ---
 Nisi ut aliquid ex ea commodi consequatur, quis autem vel eum iure reprehenderit.
 

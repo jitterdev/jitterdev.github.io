@@ -7,7 +7,7 @@ tags: [minecraft, java, fabric, fork, archived]
 summary: "Redexed is a fork of the Indexed mod by ZoeyTheEgoist, updated to Fabric 1.20.1 with new features and more mod support."
 source: "https://github.com/jitterdev/redexed"
 link: "https://modrinth.com/mod/redexed"
-order: 7
+order: 8
 ---
 Maecenas nec odio et ante tincidunt tempus donec vitae sapien ut libero venenatis faucibus.
 
